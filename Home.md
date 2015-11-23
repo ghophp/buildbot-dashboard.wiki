@@ -1,5 +1,3 @@
 Welcome to the buildbot-dashboard wiki!
 
-## Resources
-
-* [runit](/runit)
+* [runit](https://github.com/ghophp/buildbot-dashboard/wiki/runit)
